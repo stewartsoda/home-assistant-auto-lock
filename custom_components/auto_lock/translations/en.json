@@ -1,0 +1,51 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Auto lock",
+        "description": "Automatically lock a lock when it has been left unlocked. Add the integration again for each additional lock.",
+        "data": {
+          "lock_entity": "Lock",
+          "door_sensor": "Door sensor (optional)",
+          "unlock_delay": "Lock after being unlocked for",
+          "require_door_closed": "Never lock while the door is open",
+          "door_closed_delay": "Wait after door closes before locking",
+          "start_time": "Active from",
+          "end_time": "Active until (same as start = all day)",
+          "days": "Active days",
+          "retries": "Retries if locking fails",
+          "retry_interval": "Retry interval"
+        }
+      }
+    },
+    "error": { "no_days": "Select at least one day." },
+    "abort": { "already_configured": "This lock already has an Auto lock instance." }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Auto lock settings",
+        "data": {
+          "door_sensor": "Door sensor (optional)",
+          "unlock_delay": "Lock after being unlocked for",
+          "require_door_closed": "Never lock while the door is open",
+          "door_closed_delay": "Wait after door closes before locking",
+          "start_time": "Active from",
+          "end_time": "Active until (same as start = all day)",
+          "days": "Active days",
+          "retries": "Retries if locking fails",
+          "retry_interval": "Retry interval"
+        }
+      }
+    },
+    "error": { "no_days": "Select at least one day." }
+  },
+  "selector": {
+    "days": {
+      "options": {
+        "mon": "Monday", "tue": "Tuesday", "wed": "Wednesday", "thu": "Thursday",
+        "fri": "Friday", "sat": "Saturday", "sun": "Sunday"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "domain": "auto_lock",
+  "name": "Auto Lock",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/example/auto_lock",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/example/auto_lock/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
